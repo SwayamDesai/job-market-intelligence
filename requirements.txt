@@ -1,0 +1,55 @@
+# ── Core requirements (works on macOS + Linux CPU) ───────────────────────────
+# Install with: make install
+
+# Web scraping
+selenium==4.18.1
+undetected-chromedriver==3.5.5
+webdriver-manager==4.0.1
+
+# NLP + labeling
+spacy==3.7.4
+# After install, run: python -m spacy download en_core_web_lg
+rapidfuzz==3.6.2
+
+# ML inference + normalization (CPU-safe)
+torch==2.2.2
+transformers==4.40.0
+peft==0.10.0
+accelerate==0.29.3
+datasets==2.18.0
+evaluate==0.4.1
+scikit-learn==1.4.2
+sentence-transformers==2.7.0
+faiss-cpu==1.8.0.post1
+
+# GCP BigQuery
+google-cloud-bigquery==3.19.0
+google-cloud-bigquery-storage==2.24.0
+pyarrow==15.0.2
+db-dtypes==1.2.0
+
+# PostgreSQL / Supabase
+psycopg2-binary==2.9.9
+
+# FastAPI
+fastapi==0.110.1
+uvicorn[standard]==0.29.0
+pydantic==2.6.4
+pydantic-settings==2.2.1
+httpx==0.27.0
+
+# Dashboard
+streamlit==1.33.0
+plotly==5.20.0
+pandas==2.2.1
+
+# DuckDB (analytical warehouse — Sumble's exact stack)
+duckdb==0.10.2
+
+# Marimo (reactive notebooks — Sumble's exact stack)
+marimo==0.3.12
+
+# Utilities
+python-dotenv==1.0.1
+tqdm==4.66.2
+numpy==1.26.4

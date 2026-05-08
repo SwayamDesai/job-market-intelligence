@@ -1,0 +1,30 @@
+# Environment
+.venv/
+.env
+.python-version
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Data — not versioned (large files / generated artifacts)
+data/
+dataset/
+checkpoints/
+finetuned-model/
+
+# Generated artifacts
+logs/
+evaluation/
+
+# DuckDB write-ahead log
+*.wal
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/

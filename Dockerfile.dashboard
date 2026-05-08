@@ -1,0 +1,31 @@
+FROM python:3.11-slim AS builder
+
+WORKDIR /build
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    build-essential \
+    && rm -rf /var/lib/apt/lists/*
+
+COPY requirements.dashboard.txt .
+RUN pip install --no-cache-dir --prefix=/install -r requirements.dashboard.txt
+
+
+FROM python:3.11-slim
+
+WORKDIR /app
+
+COPY --from=builder /install /usr/local
+
+COPY src/dashboard.py    ./src/dashboard.py
+COPY src/config.py       ./src/config.py
+COPY src/duckdb_store.py ./src/duckdb_store.py
+COPY data/processed/warehouse.duckdb ./data/processed/warehouse.duckdb
+
+RUN mkdir -p logs evaluation dataset ontology checkpoints finetuned-model data/raw
+
+EXPOSE 8080
+
+CMD ["streamlit", "run", "src/dashboard.py", \
+     "--server.port=8080", \
+     "--server.address=0.0.0.0", \
+     "--server.headless=true"]

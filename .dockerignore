@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.env
+.DS_Store
+.git/
+logs/
+checkpoints/
+finetuned-model/
+dataset/
+data/raw/
+notebooks/
+evaluation/
+.vscode/

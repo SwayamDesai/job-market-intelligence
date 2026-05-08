@@ -1,0 +1,84 @@
+canonical_name,aliases,industry,tier
+Google,Google LLC|Alphabet Inc|Google Inc|Google Inc.|Alphabet|Google Cloud,Technology,1
+Meta,Meta Platforms|Meta Platforms Inc|Facebook|Facebook Inc|Instagram|WhatsApp,Technology,1
+Amazon,Amazon.com|Amazon Web Services|AWS|Amazon Inc,Technology,1
+Microsoft,Microsoft Corporation|Microsoft Corp|MSFT,Technology,1
+Apple,Apple Inc|Apple Inc.|Apple Computer,Technology,1
+Netflix,Netflix Inc|Netflix Inc.,Media,1
+Uber,Uber Technologies|Uber Technologies Inc,Transportation,1
+Airbnb,Airbnb Inc|Airbnb Inc.,Travel,1
+Stripe,Stripe Inc|Stripe Payments,Fintech,1
+Snowflake,Snowflake Inc|Snowflake Computing,Technology,1
+Databricks,Databricks Inc,Technology,1
+OpenAI,OpenAI Inc|OpenAI LP,AI,1
+Anthropic,Anthropic Inc|Anthropic PBC,AI,1
+Palantir,Palantir Technologies|Palantir Technologies Inc,Technology,1
+Salesforce,Salesforce Inc|Salesforce.com|Salesforce CRM,Technology,1
+Oracle,Oracle Corporation|Oracle Corp,Technology,1
+IBM,International Business Machines|IBM Corporation,Technology,1
+Intel,Intel Corporation|Intel Corp,Technology,1
+NVIDIA,NVIDIA Corporation|Nvidia Corp,Technology,1
+AMD,Advanced Micro Devices|Advanced Micro Devices Inc,Technology,1
+Qualcomm,Qualcomm Inc|Qualcomm Technologies,Technology,1
+Cisco,Cisco Systems|Cisco Systems Inc,Technology,1
+Adobe,Adobe Inc|Adobe Systems,Technology,1
+Workday,Workday Inc|Workday HCM,Technology,1
+ServiceNow,ServiceNow Inc,Technology,1
+Twilio,Twilio Inc,Technology,1
+Cloudflare,Cloudflare Inc,Technology,1
+HashiCorp,HashiCorp Inc,Technology,1
+MongoDB,MongoDB Inc,Technology,1
+Confluent,Confluent Inc,Technology,1
+Elastic,Elastic NV|Elasticsearch,Technology,1
+DataStax,DataStax Inc,Technology,1
+Splunk,Splunk Inc,Technology,1
+New Relic,New Relic Inc,Technology,1
+PagerDuty,PagerDuty Inc,Technology,1
+GitHub,GitHub Inc|GitHub by Microsoft,Technology,1
+GitLab,GitLab Inc,Technology,1
+Atlassian,Atlassian Corporation|Atlassian Inc,Technology,1
+Notion,Notion Labs|Notion Labs Inc,Technology,1
+Figma,Figma Inc,Technology,1
+Dropbox,Dropbox Inc,Technology,1
+Box,Box Inc|Box.com,Technology,1
+Zoom,Zoom Video Communications|Zoom Video|Zoom Inc,Technology,1
+Slack,Slack Technologies|Slack Inc,Technology,1
+HubSpot,HubSpot Inc,Technology,1
+Zendesk,Zendesk Inc,Technology,1
+Twitch,Twitch Interactive|Twitch Inc,Media,1
+Reddit,Reddit Inc,Media,1
+Pinterest,Pinterest Inc,Media,1
+Twitter,Twitter Inc|X Corp|X.com,Media,1
+LinkedIn,LinkedIn Corporation|LinkedIn Corp,Technology,1
+Lyft,Lyft Inc,Transportation,1
+DoorDash,DoorDash Inc,Delivery,1
+Instacart,Maplebear Inc|Instacart,Delivery,1
+Coinbase,Coinbase Inc|Coinbase Global,Fintech,1
+Robinhood,Robinhood Markets|Robinhood Inc,Fintech,1
+PayPal,PayPal Holdings|PayPal Inc,Fintech,1
+Block,Block Inc|Square Inc|Square,Fintech,1
+Visa,Visa Inc|Visa International,Finance,1
+Mastercard,Mastercard Inc|Mastercard International,Finance,1
+JPMorgan Chase,JPMorgan Chase & Co|JPMorgan|Chase Bank,Finance,1
+Goldman Sachs,Goldman Sachs Group|Goldman Sachs Inc,Finance,1
+Morgan Stanley,Morgan Stanley Inc,Finance,1
+BlackRock,BlackRock Inc,Finance,1
+Citadel,Citadel LLC|Citadel Securities,Finance,1
+Two Sigma,Two Sigma Investments|Two Sigma Inc,Finance,1
+Jane Street,Jane Street Capital|Jane Street Group,Finance,1
+Optiver,Optiver Holding|Optiver US,Finance,1
+DE Shaw,D. E. Shaw|DE Shaw Group,Finance,1
+Spotify,Spotify AB|Spotify Technology,Media,1
+ByteDance,ByteDance Ltd|TikTok,Technology,1
+Samsung,Samsung Electronics|Samsung Inc,Technology,1
+Sony,Sony Group|Sony Corporation,Technology,1
+Tesla,Tesla Inc|Tesla Motors,Automotive,1
+SpaceX,Space Exploration Technologies|SpaceX Inc,Aerospace,1
+Waymo,Waymo LLC|Waymo Inc,Automotive,1
+Cruise,Cruise LLC|Cruise Automation,Automotive,1
+DeepMind,Google DeepMind|DeepMind Technologies,AI,1
+Cohere,Cohere Inc,AI,1
+Mistral AI,Mistral AI SAS,AI,1
+Scale AI,Scale AI Inc,AI,1
+Hugging Face,Hugging Face Inc,AI,1
+Weights & Biases,Weights & Biases Inc|W&B,AI,1

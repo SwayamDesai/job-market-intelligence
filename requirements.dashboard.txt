@@ -1,0 +1,8 @@
+streamlit==1.33.0
+plotly==5.20.0
+pandas==2.2.1
+duckdb==0.10.2
+pydantic==2.6.4
+pydantic-settings==2.2.1
+python-dotenv==1.0.1
+numpy==1.26.4

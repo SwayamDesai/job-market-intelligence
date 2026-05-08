@@ -1,0 +1,63 @@
+# Skypilot task config for QLoRA finetuning on GCP.
+#
+# Skypilot abstracts cloud VMs — same YAML works on GCP, AWS, or Azure.
+# It handles: spot instance interruptions, automatic checkpointing,
+# SSH access, and teardown when the job finishes.
+#
+# Why Skypilot (same reason Sumble uses it):
+# - Launch an A100 on GCP for $1.20/hr spot vs $3.67/hr on-demand
+# - If the spot instance is preempted, Skypilot restarts from last checkpoint
+# - No manual SSH, no manual environment setup — just: sky launch this_file.yaml
+#
+# Usage:
+#   pip install skypilot[gcp]
+#   sky check gcp              # verify GCP credentials
+#   sky launch scripts/skypilot_train.yaml
+#   sky logs job-market-finetune   # stream training logs
+#   sky down job-market-finetune   # tear down after training
+
+name: job-market-finetune
+
+resources:
+  cloud: gcp
+  accelerators: A100:1          # 1× A100 80GB — fits full finetune easily
+  # Use spot for ~60% cost reduction. Skypilot auto-recovers from preemption.
+  use_spot: true
+  disk_size: 100                # GB — enough for model weights + dataset
+  region: us-central1           # closest GCP region with A100 availability
+
+# Sync local files to the cloud instance
+workdir: .
+
+# Environment variables passed to the training script
+envs:
+  HF_HUB_CACHE: /tmp/hf_cache
+  TOKENIZERS_PARALLELISM: "false"
+
+# One-time setup — runs before the main job
+setup: |
+  conda create -n finetune python=3.11 -y
+  conda activate finetune
+  pip install torch==2.2.2 --index-url https://download.pytorch.org/whl/cu121
+  pip install transformers==4.40.0 peft==0.10.0 trl==0.8.6 accelerate==0.29.3
+  pip install bitsandbytes==0.43.0 datasets==2.18.0
+  python -c "from huggingface_hub import login; print('HF ready')"
+
+# Main training command
+run: |
+  conda activate finetune
+  cd /job-market-intelligence
+  python scripts/finetune.py 2>&1 | tee logs/finetune_skypilot.log
+
+  # Copy merged model back to GCS for persistence
+  # (replace with your GCS bucket)
+  # gsutil -m cp -r finetuned-model/ gs://YOUR_BUCKET/job-market-intel/finetuned-model/
+
+file_mounts:
+  # Mount your GCS bucket for checkpoints
+  # /checkpoints:
+  #   source: gs://YOUR_BUCKET/job-market-intel/checkpoints
+  #   mode: MOUNT
+  /tmp/dataset:
+    source: dataset/          # uploads your local dataset/ to the VM
+    mode: COPY
